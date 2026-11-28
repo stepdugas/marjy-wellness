@@ -1220,12 +1220,35 @@ section {
     margin-bottom: var(--space-sm);
 }
 
+.testimonial-eyebrow {
+    text-align: center;
+    margin-bottom: var(--space-sm);
+}
+
 .testimonial-rule {
     width: 100%;
+    max-width: 620px;
     height: 1px;
     background: var(--hairline);
     border: 0;
-    margin: 0 0 var(--space-md);
+    margin: 0 auto var(--space-lg);
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+}
+
+@media (min-width: 900px) {
+    .testimonial-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-lg);
+    }
+
+    .testimonial-grid .testimonial {
+        max-width: none;
+    }
 }
 
 .testimonial-quote {
