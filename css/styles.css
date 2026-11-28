@@ -573,25 +573,6 @@ section {
     font-style: italic;
 }
 
-.mantra-close {
-    font-family: var(--font-serif);
-    font-size: clamp(1.15rem, 1.8vw, 1.35rem);
-    line-height: 1.5;
-    color: var(--ink-soft);
-    max-width: 32ch;
-    margin: 0 auto;
-}
-
-/* --------------------------------------------------------------------------
-   Pull quote
-   -------------------------------------------------------------------------- */
-.pull-quote {
-    max-width: 720px;
-    margin-inline: auto;
-    text-align: center;
-    padding-block: var(--space-lg);
-}
-
 /* --------------------------------------------------------------------------
    Feature (photo + copy side-by-side)
    -------------------------------------------------------------------------- */
@@ -623,25 +604,6 @@ section {
 
 .feature-copy .eyebrow {
     margin-bottom: var(--space-md);
-}
-
-.pull-quote p {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-size: clamp(1.3rem, 2.4vw, 1.85rem);
-    line-height: 1.5;
-    color: var(--ink);
-    max-width: none;
-    margin: 0 auto var(--space-md);
-}
-
-.pull-quote cite {
-    display: block;
-    font-style: normal;
-    font-size: 0.72rem;
-    letter-spacing: 0.28em;
-    text-transform: uppercase;
-    color: var(--walnut);
 }
 
 /* --------------------------------------------------------------------------
@@ -829,7 +791,6 @@ section {
     padding: var(--space-lg);
     display: flex;
     flex-direction: column;
-    min-height: 200px;
 }
 
 .pricing-box-header {
@@ -1205,6 +1166,11 @@ section {
     margin-top: var(--space-lg);
 }
 
+.service-cta {
+    text-align: center;
+    padding-top: var(--space-lg);
+}
+
 .service-hero-photo {
     aspect-ratio: 4 / 3;
     max-height: 520px;
@@ -1259,10 +1225,6 @@ section {
     max-width: 620px;
     margin: 0 auto;
     text-align: left;
-}
-
-.testimonial .eyebrow {
-    margin-bottom: var(--space-sm);
 }
 
 .testimonial-eyebrow {

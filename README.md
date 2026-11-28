@@ -27,7 +27,8 @@ marjy-wellness/
 ├── work-with-me.html           # Ways to work together (hub / overview)
 ├── organizing.html             # Professional Organizing (full page + pricing)
 ├── craniosacral-polarity.html  # Craniosacral & Polarity Therapy
-├── holistic-guidance.html      # Holistic Guidance
+├── holistic-herbal-consultations.html  # Holistic & Herbal Consultations
+├── holistic-guidance.html      # Redirect stub for the renamed page
 ├── contact.html                # Netlify contact form
 ├── css/styles.css              # Design system + all page styles
 ├── js/main.js                  # Header + footer HTML, mobile nav, dropdown, current-page state
