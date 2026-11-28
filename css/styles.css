@@ -1078,15 +1078,22 @@ section {
 }
 
 .service-intro h1 {
-    margin-bottom: var(--space-md);
+    margin-bottom: var(--space-sm);
 }
 
-.service-lede {
+.service-sublede {
     font-family: var(--font-serif);
     font-style: italic;
     font-size: clamp(1.35rem, 2.2vw, 1.65rem);
     line-height: 1.5;
     color: var(--ink);
+    margin-bottom: var(--space-md);
+}
+
+.service-lede {
+    font-size: clamp(1rem, 1.3vw, 1.125rem);
+    line-height: 1.65;
+    color: var(--walnut);
     margin-bottom: var(--space-md);
 }
 
