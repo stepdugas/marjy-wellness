@@ -829,6 +829,7 @@ section {
     padding: var(--space-lg);
     display: flex;
     flex-direction: column;
+    min-height: 200px;
 }
 
 .pricing-box-header {
@@ -1089,7 +1090,7 @@ section {
    -------------------------------------------------------------------------- */
 .service-intro {
     max-width: 640px;
-    margin: 0 auto var(--space-xl);
+    margin: 0 auto var(--space-lg);
     text-align: center;
 }
 
@@ -1116,7 +1117,7 @@ section {
 .service-questions {
     list-style: none;
     padding: 0;
-    margin: 0 auto var(--space-xl);
+    margin: 0 auto var(--space-lg);
     max-width: 520px;
     text-align: center;
     display: flex;
@@ -1134,7 +1135,7 @@ section {
 .four-rs {
     list-style: none;
     padding: 0;
-    margin: 0 auto var(--space-xl);
+    margin: 0 auto var(--space-lg);
     max-width: 560px;
     display: grid;
     gap: var(--space-md);
@@ -1193,7 +1194,7 @@ section {
 }
 
 .modality {
-    margin-bottom: var(--space-lg);
+    margin-bottom: var(--space-md);
 }
 
 .modality-name {
@@ -1212,7 +1213,7 @@ section {
     font-size: clamp(1.3rem, 1.9vw, 1.55rem);
     color: var(--ink);
     text-align: center;
-    margin-top: var(--space-xl);
+    margin-top: var(--space-lg);
     margin-bottom: var(--space-md);
 }
 
