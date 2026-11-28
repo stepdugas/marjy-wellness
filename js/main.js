@@ -31,7 +31,7 @@ const headerHTML = `
                 <ul id="services-menu" class="dropdown-menu">
                     <li><a href="organizing.html" data-nav="organizing">Professional Organizing</a></li>
                     <li><a href="craniosacral-polarity.html" data-nav="craniosacral">Craniosacral &amp; Polarity Therapy</a></li>
-                    <li><a href="holistic-guidance.html" data-nav="holistic">Holistic Guidance</a></li>
+                    <li><a href="holistic-herbal-consultations.html" data-nav="holistic">Holistic &amp; Herbal Consultations</a></li>
                 </ul>
             </li>
             <li><a href="contact.html" data-nav="contact">Contact</a></li>

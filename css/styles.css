@@ -807,6 +807,10 @@ section {
     .pricing-grid {
         grid-template-columns: 1fr 1fr;
     }
+
+    .pricing-grid-three {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
 
 .pricing-box {
