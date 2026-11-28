@@ -557,8 +557,8 @@ section {
     font-size: clamp(1.35rem, 2.4vw, 1.9rem);
     line-height: 1.5;
     color: var(--ink);
-    max-width: 34ch;
-    margin: 0 auto var(--space-lg);
+    max-width: 48ch;
+    margin: 0 auto;
     font-style: italic;
 }
 
@@ -1015,6 +1015,7 @@ section {
     font-family: var(--font-serif);
     font-style: italic;
     font-size: clamp(1.25rem, 2vw, 1.75rem);
+    line-height: 1.35;
     color: var(--walnut);
     margin: 0 0 var(--space-lg);
 }
