@@ -290,6 +290,17 @@ section {
     background: var(--walnut);
 }
 
+/* Dropdown items use a background highlight instead of an underline,
+   since a line between vertically-stacked items reads as a divider */
+.dropdown-menu a[aria-current="page"] {
+    color: var(--walnut);
+    background: var(--ground-warm);
+}
+
+.dropdown-menu a[aria-current="page"]::after {
+    content: none;
+}
+
 .nav-toggle {
     display: none;
     width: 40px;
